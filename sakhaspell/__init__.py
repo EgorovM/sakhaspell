@@ -17,7 +17,7 @@ from .norm import normalize
 from .pipeline import Correction, Pipeline
 from .tokenize import Token, tokenize, words
 
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 __all__ = [
     "SpellChecker", "Lexicon", "Pipeline", "Correction",
     "Issue", "Suggestion", "Verdict",
